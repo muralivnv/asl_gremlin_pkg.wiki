@@ -22,3 +22,6 @@ This is already mentioned on _**[mavros-pkg-installation](wiki.ros.org/mavros)**
      - edit params **wheel/motor/omega_to_pwm/omega** and **wheel/motor/omega_to_pwm/pwm** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`
    - Also the maximum angular velocity of the wheel need to given,
      - edit param **wheel/max_angular_vel** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`
+3. Simulation rate
+   - The rate at which the trajectory and control signals needs to be updated(**default 10Hz**)
+     - edit param **sim/rate** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`
