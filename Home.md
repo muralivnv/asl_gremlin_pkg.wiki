@@ -25,3 +25,6 @@ This is already mentioned on _**[mavros-pkg-installation](wiki.ros.org/mavros)**
 3. Simulation rate
    - The rate at which the trajectory and control signals needs to be updated(**default 10Hz**)
      - edit param **sim/rate** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`
+4. Waypoint Proximity radius
+   - This is the value that will be used by the rover for creating trajectory for the next waypoint when rover it at a distance of __sim/waypoint_proximity__(**default 0.8m**)
+   - edit param **sim/waypoint_proximity** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`
