@@ -1,5 +1,3 @@
-# asl_gremlin_pkg wiki
-
 ## Package Dependencies
 As this package is created for the rover that uses pixhawk(APM), the package **mavros** is required for obtaining the sensor data from pixhawk. 
 And to command the motors, **Arduino-rosserial** is required.
