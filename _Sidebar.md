@@ -5,6 +5,8 @@
 
 [[Dynamic-Reconfigure Client Setup]]
 
+[[Building]]
+
 # Usage
 [[Launching Package]]
 
