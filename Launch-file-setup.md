@@ -12,7 +12,7 @@ trajectory:
     publisher_topic: trajectory/reference
 ```
 **Note:** Don't hardcode the topic names. If you do make sure to change the necessary topic names in other files as well.
-          And also don't put '/' in front of the parameter value.
+          And also don't put `'/'` in front of the parameter value.
 
 
 ## Launching Package:
