@@ -3,7 +3,7 @@ As this package is created for the rover that uses pixhawk(APM), the package **m
 And to command the motors, **Arduino-rosserial** is required.
 ### dependency installation links
 _**[mavros-pkg-installation](wiki.ros.org/mavros)**_
-_**[mavros-pkg-installation-ARM-devices]()**_
+_**[mavros-pkg-installation-ARM-devices](https://dev.px4.io/en/ros/mavros_installation.html)**_
 _**[arduino-rosserial-installation](https://www.clearpathrobotics.com/2015/01/arduino-ros/)**_
 
 ## Configuration
