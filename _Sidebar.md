@@ -7,6 +7,9 @@
 
 [[Building]]
 
+# Package Information
+[[Co-ordinate frame]]
+
 # Usage
 [[Launching Package and Node Information]]
 
