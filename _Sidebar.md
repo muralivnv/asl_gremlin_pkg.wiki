@@ -8,7 +8,7 @@
 [[Building]]
 
 # Usage
-[[Launching Package]]
+[[Launching Package and Node Information]]
 
 [[Setting Waypoints]]
 
