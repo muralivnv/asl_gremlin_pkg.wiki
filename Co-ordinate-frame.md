@@ -1,4 +1,4 @@
-The coordinate that was used is **ENU(East, North, UP)** 
+The coordinate frame that was used is **ENU(East, North, UP)** 
 ```
 (+ve) x-axis -> East  
 (+ve) y-axis -> North  
