@@ -11,9 +11,7 @@ to
 trajectory:
     publisher_topic: trajectory/reference
 ```
-**Note:** Don't hardcode the topic names. If you do make sure to change the necessary topic names in other files as well.
-          And also don't put `'/'` in front of the parameter value.
-
+**Note:** Don't hardcode the topic names in a node file. If you do make sure to change the necessary topic names in other nodes or header files as well. And also don't put `'/'` in front of the parameter value.
 
 ## Launching Package:
 In order to launch the package, use the launch file `asl_gremlin_pkg/asl_gremlin_pkg/launch/launch_asl_gremlin.launch`.
