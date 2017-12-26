@@ -5,7 +5,7 @@
 
 [[Building]]
 
-[[Launch file and Namespace setup]]
+[[Namespace setup]]
 
 # Package Information
 [[Co-ordinate frame]]
