@@ -1,10 +1,6 @@
 Launch, follow the instructions described in [Additional-Configuration-and-Package-Launching](Additional-Configuration-and-Package-Launching) page.  
 
-Once all the necessary setup is done, using the command  
-
-**` roslaunch asl_gremlin_pkg launch_asl_gremlin.launch`**  
-
-will launch the package (may need to source the package before launching it). when the above file is run, the following nodes will be launched,
+Once the package is launched, the following nodes will be launched
 
 | Node | Location in pkg | Purpose|
 | :---: | :---: | :---: |
