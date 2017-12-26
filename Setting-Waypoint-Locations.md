@@ -18,27 +18,27 @@ The above flags can thought of as `n` is for `new` and `a` is for `add/append`
 
 ### Usage Examples
 * For setting the waypoints to **X: [10,20,30], Y:[40,50,60]**
-     ```
+     ```bash
      rosrun trajectory_generation waypointSet_client -nx "10,20,30" -ny "40,50,60"
      ```
      (OR) by running the same command twice with individual flags  
-     ```
+     ```bash
      rosrun trajectory_generation waypointSet_client -nx "10,20,30" 
      ```  
-     ```
+     ```bash
      rosrun trajectory_generation waypointSet_client -ny "40,50,60"  
      ```
 * Now let's say we need to add **X: [80,90] and Y: [20,30]** to the existing Waypoints
-     ```
+     ```bash
      rosrun trajectory_generation waypointSet_client -ax "80, 90" -ay "20, 30"
      ```
      (OR) by running the same command twice with individual flags  
-     ```
+     ```bash
      rosrun trajectory_generation waypointSet_client -ax "80,90"
      ```  
      ```
      rosrun trajectory_generation waypointSet_client -ay "20,30" 
-
+     ```
 **Note**: Space after comma is fine. These flags can be used with any combination like
 
 ` rosrun trajectory_generation waypointSet_client -ay "20,30" -nx "2,15,30" `
