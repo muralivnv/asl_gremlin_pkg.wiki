@@ -50,7 +50,3 @@ The above flags can thought of as `n` is for `new` and `a` is for `add/append`
 rosrun trajectory_generation waypointSet_client -nx "atan2(15,2),  10*cos(25*pi/180), sqrt( 2^2 + 10^2)"
 ```  
 to parse the expression a **Recursive Descent Algorithm** from [codeplea/tinyexpr](https://github.com/codeplea/tinyexpr) is used.
-
-### Extending functionality
-
-
