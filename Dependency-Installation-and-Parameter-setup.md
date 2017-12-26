@@ -38,3 +38,6 @@ This is already mentioned on _**[mavros-pkg-config](https://github.com/mavlink/m
    - As the trajectory generator stitches the successive minimum jerk trajectory with a constant velocity circular trajectory, the following parameters can be changed(**default values are set**)
    - **sim/min_turn_radius** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml` (default 2 m).
    - **sim/const_turn_vel** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml` (default 0.5 m/sec).
+
+
+**[\<\<PrevPage](Dependency-Installation-and-Parameter-setup)**  |  **[\>\>NextPage](Building)**
