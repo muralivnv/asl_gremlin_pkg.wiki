@@ -1,15 +1,20 @@
 ## Package Dependencies
-As this package is created for the rover that uses pixhawk(APM), the package **mavros** is required for obtaining the sensor data from pixhawk. 
+As this package is created for the ground vehicles that uses pixhawk(APM), the package **mavros** is required for obtaining the sensor data from pixhawk. 
 And to command the motors, **Arduino-rosserial** is required.
 ### dependency installation links
-_**[mavros-pkg-installation](http://wiki.ros.org/mavros)**_
-_**[mavros-pkg-installation-ARM-devices](https://dev.px4.io/en/ros/mavros_installation.html)**_
-_**[arduino-rosserial-installation](https://www.clearpathrobotics.com/2015/01/arduino-ros/)**_
+**MavROS Installation**
+* _**[mavros-pkg-installation](github.com/mavlink/mavros/blob/master/mavros/README.md#binary-installation-deb)**_  
+
+If Arm device is used(Odroid, Raspberry Pi, etc) then follow instructions given below
+* _**[mavros-pkg-installation-ARM-devices](https://github.com/mavlink/mavros/blob/master/mavros/README.md#source-installation)**_  
+
+**Arduino-ROSSERIAL Installation** 
+* _**[arduino-rosserial-installation](https://www.clearpathrobotics.com/2015/01/arduino-ros/)**_
 
 ## Configuration
 ### MAVROS configuration
 In order to use mavros-pkg, the necessary port number(/dev/ttyUSB* or /dev/ttyACM*) and baudrate of 921600 need to be set inside the mavros launch files apm2.launch (if APM stack autopilot is used) or px4.launch(if px4 stack autopilot is used).
-This is already mentioned on _**[mavros-pkg-installation](wiki.ros.org/mavros)**_ website.
+This is already mentioned on _**[mavros-pkg-config](https://github.com/mavlink/mavros/blob/master/mavros/README.md#programs)**_ website.
 
 ### asl_gremlin_pkg configuration
 1. Encoder configuration
@@ -25,4 +30,11 @@ This is already mentioned on _**[mavros-pkg-installation](wiki.ros.org/mavros)**
      - edit param **sim/rate** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`
 4. Waypoint Proximity radius
    - This is the value that will be used by the rover for creating trajectory for the next waypoint when rover it at a distance of __sim/waypoint_proximity__(**default 0.8m**)
-   - edit param **sim/waypoint_proximity** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`
+   - edit param **sim/waypoint_proximity** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml` 
+5. Maximum Rover Acceleration
+   - This is the value that will be used by the trajectory_generator to create acceleration constrained trajectory
+   - edit param **sim/max_accel** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml`. The units are in (m/s^2)
+6. Rover Turning
+   - As the trajectory generator stitches the successive minimum jerk trajectory with a constant velocity circular trajectory, the following parameters can be changed(**default values are set**)
+   - **sim/min_turn_radius** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml` (default 2 m).
+   - **sim/const_turn_vel** in file `asl_gremlin_pkg/asl_gremlin_pkg/config/rover_parameters.yaml` (default 0.5 m/sec).
