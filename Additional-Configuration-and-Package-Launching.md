@@ -15,9 +15,10 @@ trajectory:
 
 ## Launching Package:
 In order to launch the package, use the launch file `asl_gremlin_pkg/asl_gremlin_pkg/launch/launch_asl_gremlin.launch`.
-### Launch File Setup:
-Before launching the package two parameters need to set up,
-1. Arduino-port number (`arg encoder_port`): Port that Arduino is connected to.
-2. robot-name(`arg robot_name`): This the name under which all the nodes will be launched(basically namespace)
+The launch file expects two parameters, 
+* Arduino-port number
+* Robot name (or) Namespace
 
-mavros launch file path needs to specified as well.
+```
+roslaunch asl_gremlin_pkg launch_asl_gremlin.launch arduino_port:=<arduino-port> robot_name:=<robot_name>
+```
