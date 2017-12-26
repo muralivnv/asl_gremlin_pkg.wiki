@@ -19,7 +19,7 @@ The launch file expects two parameters,
 * Arduino-port number
 * Robot name (or) Namespace
 
-```
+```bash
 roslaunch asl_gremlin_pkg launch_asl_gremlin.launch arduino_port:=<arduino-port> robot_name:=<robot_name>
 ```
 
