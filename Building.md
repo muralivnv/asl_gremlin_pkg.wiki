@@ -19,7 +19,7 @@ source ~/.bashrc
 ```
 Export path to provided **bash_scripts**
 ```
-echo "PATH=\$\{HOME\}/asl_gremlin_pkg/src/bash_scripts:\$\{PATH\}" >> ~/.bashrc
+echo "PATH=\${HOME}/asl_gremlin_pkg/src/bash_scripts:\${PATH}" >> ~/.bashrc
 echo "export PATH" >> ~/.bashrc
 source ~/.bashrc
 ```
