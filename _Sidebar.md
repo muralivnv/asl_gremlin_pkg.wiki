@@ -1,11 +1,11 @@
 # Configuration
+[[Downloading repository]]
+
 [[Dependency Installation and Parameter setup]]
 
-[[Launch file setup]]
-
-[[Dynamic-Reconfigure Client Setup]]
-
 [[Building]]
+
+[[Launch file and Namespace setup]]
 
 # Package Information
 [[Co-ordinate frame]]
@@ -21,4 +21,4 @@
 
 [[Starting and Stopping Rover]]
 
-[[Helper bash_scripts]]
+# Helper Bash-Scripts
