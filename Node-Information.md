@@ -1,4 +1,4 @@
-Before proceeding to launch the package, follow the instructions described in [Launch-File-Setup](Launch-file-setup) page.  
+Launch, follow the instructions described in [Additional-Configuration-and-Package-Launching](Additional-Configuration-and-Package-Launching) page.  
 
 Once all the necessary setup is done, using the command  
 
