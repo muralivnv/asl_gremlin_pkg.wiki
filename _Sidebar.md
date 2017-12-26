@@ -16,7 +16,7 @@
 # Usage
 [[Node Information]]
 
-[[Setting Waypoints]]
+[[Setting Waypoint Locations]]
 
 [[Setting Control Gains]]
 
