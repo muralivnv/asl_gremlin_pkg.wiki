@@ -7,11 +7,14 @@
 
 [[Namespace setup]]
 
+# Launching package
+[[ Additional Configuration and Package Launching]]
+
 # Package Information
 [[Co-ordinate frame]]
 
 # Usage
-[[Launching Package and Node Information]]
+[[Node Information]]
 
 [[Setting Waypoints]]
 
