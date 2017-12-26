@@ -22,3 +22,5 @@ The launch file expects two parameters,
 ```
 roslaunch asl_gremlin_pkg launch_asl_gremlin.launch arduino_port:=<arduino-port> robot_name:=<robot_name>
 ```
+
+**Note**: The <robot_name> should be same as what was set in [Namespace-setup](Namespace-setup)
