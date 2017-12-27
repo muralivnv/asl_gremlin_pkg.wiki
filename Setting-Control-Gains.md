@@ -1,0 +1,2 @@
+After launching the package as mentioned in launching-package section, waypoints that the rover need to reach can be setup by using the dynamic-reconfigure-client provided.
+The dynamic-reconfigure-server for the waypoints will be running inside the trajectory-generator-node and a client node located at /asl_gremlin_pkg/src/trajectory_generation/src/waypointSet_client.cpp is written to interface with the server. The following command line flags(any one) was expected by the client to set the waypoints
