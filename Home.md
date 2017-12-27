@@ -17,11 +17,11 @@ Welcome to the **asl_gremlin_pkg** wiki!
   - [[ Launching using bash-scripts ]]
 
 ## Package Information
-  - [[Co-ordinate frame]]
+  - [[Co-ordinate Frame]]
 
-## Usage
   - [[Node Information]]
 
+## Usage
   - [[Setting Waypoint Locations]]
 
   - [[Starting and Stopping Rover]]
@@ -29,5 +29,5 @@ Welcome to the **asl_gremlin_pkg** wiki!
   - [[Changing Controller Gains]]
 
   - [[Selecting Feedback]]
-  
-  - [[Automatic Data Recording]]
+
+## Extending Package Functionality
