@@ -5,7 +5,7 @@ In-order for the rover to start moving after launching and setting waypoints, th
 ```bash
 rostopic pub /<robot-name>/start_sim std_msgs/Bool "data: true"
 ```
-(or) simply run the following bash_script
+(or) simply run the bash_script `start_sim.sh` as follows
 ```bash
 start_sim.sh
 ```
@@ -14,7 +14,7 @@ Similarly to stop the rover simply publish the data as `false` to the topic `<ro
 ```bash
 rostopic pub /<robot-name>/start_sim std_msgs/Bool "data: false"
 ```
-(or) simply run the following bash_script
+(or) simply run the bash_script `stop_sim.sh` as follows
 ```bash
 stop_sim.sh
 ```
