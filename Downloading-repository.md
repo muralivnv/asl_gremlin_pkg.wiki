@@ -12,4 +12,4 @@ sudo cp -r asl_gremlin_pkg/* ~/asl_gremlin_pkg/src/.
 cd ~/asl_gremlin_pkg
 ```
 
-**[\<\<PrevPage](https://github.com/muralivnv/asl_gremlin_pkg/wiki)**  |  **[\>\>NextPage](Dependency-Installation-and-Parameter-setup)**
+**[\<\<PrevPage](https://github.com/muralivnv/asl_gremlin_pkg/wiki)**  |  **[NextPage\>\>](Dependency-Installation-and-Parameter-setup)**
