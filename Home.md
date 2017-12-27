@@ -20,6 +20,8 @@ Welcome to the **asl_gremlin_pkg** wiki!
   - [[Co-ordinate Frame]]
 
   - [[Node Information]]
+  
+  - [[Automatic Data Recording]]
 
 ## Usage
   - [[Setting Waypoint Locations]]
