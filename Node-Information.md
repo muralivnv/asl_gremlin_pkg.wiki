@@ -6,7 +6,7 @@ Once the package is launched, the following nodes will be launched
 | :---: | :---: | :---: |
 | `mavros-nodes` | located in package **mavros** | launches mavlink between pixhawk and rover|
 | `rosserial` | located in package **rosserial-python** | connection between arduino and ROS |
-| `trajectory_generator` | `asl_gremlin_pkg/trajectory_generation/src/trajectory_generator_node.cpp` | creates reference trajectory|
+| `trajectory_generator` | `asl_gremlin_pkg/trajectory_generation/src/trajectory_generator_with_turning_node.cpp` | creates reference trajectory|
 | `backstepping_controller` | `asl_gremlin_pkg/controller/src/backstepping_controller_node.cpp` | generates motor control signals|
 | `angular_vel_to_pwm` | `asl_gremlin_pkg/controller/src/angular_vel_to_pwm_node.cpp` | converts commanded angular velocity to motor pwm signal using relationship from line[#11](https://github.com/muralivnv/asl_gremlin_pkg/blob/ebf12c023b4b2be6a399cc4fa88d8aeb584f93a4/asl_gremlin_pkg/config/rover_parameters.yaml#L11) |
 | `cmd_pwm_to_arduino_pwm` | `asl_gremlin_pkg/controller/src/cmd_pwm_to_arduino_pwm.cpp` | converts commanded pwm to Int16MultiArray data before sending to Arduino|
