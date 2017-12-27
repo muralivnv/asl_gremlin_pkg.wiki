@@ -30,4 +30,6 @@ Welcome to the **asl_gremlin_pkg** wiki!
 
   - [[Selecting Feedback]]
 
+## Plotting
+
 ## Extending Package Functionality
