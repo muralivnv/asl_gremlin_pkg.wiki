@@ -1,5 +1,5 @@
 After launching the package as mentioned in **[launching-package](https://github.com/muralivnv/asl_gremlin_pkg/wiki/Additional-Configuration-and-Package-Launching#launching-package)** section waypoints that the rover need to go reach can be setup by using the dynamic-reconfigure-client provided.  
-The **dynamic-reconfigure-server** for the waypoints will be running inside the **trajectory-generator-node** and a client node located at `/asl_gremlin_pkg/src/trajectory_generator/src/waypointSet_client.cpp` is written to interface with the server. The following command line flags(any one) was expected by the client to set the waypoints
+The **dynamic-reconfigure-server** for the waypoints will be running inside the **trajectory-generator-node** and a client node located at `/asl_gremlin_pkg/src/trajectory_generation/src/waypointSet_client.cpp` is written to interface with the server. The following command line flags(any one) was expected by the client to set the waypoints
 
 ### waypointSet_client Flags
 ```
@@ -12,7 +12,7 @@ The **dynamic-reconfigure-server** for the waypoints will be running inside the 
 The above flags can thought of as `n` is for `new` and `a` is for `add/append`
 
 ### Syntax
-` rosrun trajectory_generator waypointSet_client <X-Flag> "<X-data>" <Y-Flag> "<Y-data>"`  
+` rosrun trajectory_generation waypointSet_client <X-Flag> "<X-data>" <Y-Flag> "<Y-data>"`  
 
 **Note**: The \<X-data> and \<Y-data> should be a comma separated values insides double quotes. And the units should be in **'meters'**
 
