@@ -25,4 +25,4 @@ roslaunch asl_gremlin_pkg launch_asl_gremlin.launch arduino_port:=<arduino-port>
 
 **Note**: The <robot_name> should be same as what was set in [Namespace-setup](Namespace-setup)
 
-**[\<\<PrevPage](Namespace-setup)**  |  **[\>\>NextPage](https://github.com/muralivnv/asl_gremlin_pkg/wiki/Co-ordinate-frame)**
+**[\<\<PrevPage](Namespace-setup)**  |  **[NextPage\>\>](https://github.com/muralivnv/asl_gremlin_pkg/wiki/Co-ordinate-frame)**
