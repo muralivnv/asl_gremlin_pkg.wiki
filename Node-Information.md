@@ -18,4 +18,4 @@ Once the package is launched, the following nodes will be launched
 
 
 
-**[\<\<PrevPage](https://github.com/muralivnv/asl_gremlin_pkg/wiki/Co-ordinate-frame)**  |  **[\>\>NextPage](Setting-Waypoint-Locations)**
+**[\<\<PrevPage](https://github.com/muralivnv/asl_gremlin_pkg/wiki/Co-ordinate-frame)**  |  **[NextPage\>\>](Setting-Waypoint-Locations)**
