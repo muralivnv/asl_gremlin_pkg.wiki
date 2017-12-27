@@ -23,5 +23,5 @@ echo "PATH=\${HOME}/asl_gremlin_pkg/src/bash_scripts:\${PATH}" >> ~/.bashrc
 echo "export PATH" >> ~/.bashrc
 source ~/.bashrc
 ```
-**[\<\<PrevPage](Dependency-Installation-and-Parameter-setup)**  |  **[\>\>NextPage](Namespace-setup)**
+**[\<\<PrevPage](Dependency-Installation-and-Parameter-setup)**  |  **[NextPage\>\>](Namespace-setup)**
 
