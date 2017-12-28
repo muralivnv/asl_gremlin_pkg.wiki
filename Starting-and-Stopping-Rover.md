@@ -18,3 +18,5 @@ rostopic pub /<robot-name>/start_sim std_msgs/Bool "data: false"
 ```bash
 stop_sim.sh
 ```
+
+**[\<\<PrevPage](Setting-Waypoint-Locations)**  |  **[NextPage\>\>](Changing-Controller-Gains)**
