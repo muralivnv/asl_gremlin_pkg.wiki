@@ -23,6 +23,11 @@ The launch file expects two parameters,
 roslaunch asl_gremlin_pkg launch_asl_gremlin.launch arduino_port:=<arduino-port> robot_name:=<robot_name>
 ```
 
+For example if **Arduino** is connected to port `/dev/ttyACM0` and the robot name that was set as in section [Namespace-setup](Namespace-setup) is `asl_gremlin` then
+```bash
+roslaunch asl_gremlin_pkg launch_asl_gremlin.launch arduino_port:=/dev/ttyACM0 robot_name:=asl_gremlin
+```
+
 **Note**: The <robot_name> should be same as what was set in [Namespace-setup](Namespace-setup)
 
 **[\<\<PrevPage](Namespace-setup)**  |  **[NextPage\>\>](https://github.com/muralivnv/asl_gremlin_pkg/wiki/Co-ordinate-frame)**
