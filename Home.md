@@ -33,5 +33,6 @@ Welcome to the **asl_gremlin_pkg** wiki!
   - [[Selecting Feedback]]
 
 ## Plotting
+  - [[From ROSBag]]
 
 ## Extending Package Functionality
