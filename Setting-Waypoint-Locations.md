@@ -88,4 +88,4 @@ If in need of any help provide flag `-h`
 ```
 set_waypoints.sh -h
 ```
-**[\<\<PrevPage](Node-Information)**  |  **[NextPage\>\>](Setting-Control-Gains)**
+**[\<\<PrevPage](Node-Information)**  |  **[NextPage\>\>](Starting-and-Stopping-Rover)**
