@@ -19,5 +19,5 @@ launch_asl_gremlin_split.sh 192.168.0.113
 When the bash-script `launch_asl_gremlin.sh` is used all the STDOUT from ROS will be displayed in a single terminal.
 But when the bash-script `launch_asl_gremlin_split.sh` is used, the terminal will be split into three parts. The STDOUT from **MAVROS** and **ROSSERIAL** will be displayed in one part, STDOUT from **asl_gremlin_pkg** will be displayed in another part and finally the third split screen part can be used for **setting waypoints, etc**
 
-
+**[\<\<PrevPage](Additional-Configuration-and-Package-Launching)**  |  **[NextPage\>\>](https://github.com/muralivnv/asl_gremlin_pkg/wiki/Co-ordinate-frame)**
 
