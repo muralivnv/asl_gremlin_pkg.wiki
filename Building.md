@@ -17,7 +17,7 @@ After the above command process is done, **source** the __asl_gremlin_pkg__ as f
 echo "source ~/asl_gremlin_pkg/devel/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
-Export path to provided **bash_scripts**
+Export path to the provided **bash_scripts**
 ```bash
 echo "PATH=\${HOME}/asl_gremlin_pkg/src/bash_scripts:\${PATH}" >> ~/.bashrc
 echo "export PATH" >> ~/.bashrc
