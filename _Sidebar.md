@@ -29,5 +29,6 @@
   - [[Selecting Feedback]]
 
 ## Plotting
+  - [[From ROSBag]]
 
 ## Extending Package Functionality
