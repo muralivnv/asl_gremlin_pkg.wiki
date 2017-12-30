@@ -1,6 +1,6 @@
 ## Package Dependencies
-As this package is created for the ground vehicles that uses pixhawk(APM), the package **mavros** is required for obtaining the sensor data from pixhawk. 
-And to command the motors, **Arduino-rosserial** is required.
+As this package is created for the ground vehicles which uses pixhawk(APM/PX4), the package **mavros** is required for obtaining the sensor data from pixhawk. 
+Also to command the motors from using ROS framework, **Arduino-rosserial** is required.
 ### dependency installation links
 **MavROS Installation**
 * _**[mavros-pkg-installation](github.com/mavlink/mavros/blob/master/mavros/README.md#binary-installation-deb)**_  
@@ -13,7 +13,7 @@ If Arm device is used(Odroid, Raspberry Pi, etc) then follow instructions given 
 
 ## Configuration
 ### MAVROS configuration
-In order to use mavros-pkg, the necessary port number(/dev/ttyUSB* or /dev/ttyACM*) and baudrate of 921600 need to be set inside the mavros launch files apm2.launch (if APM stack autopilot is used) or px4.launch(if px4 stack autopilot is used).
+In order to use mavros-pkg, the necessary port number(/dev/ttyUSB* or /dev/ttyACM*) and a baudrate of 921600 need to be set inside the mavros launch files apm2.launch (if APM stack autopilot is used) or px4.launch(if px4 stack autopilot is used).
 This is already mentioned on _**[mavros-pkg-config](https://github.com/mavlink/mavros/blob/master/mavros/README.md#programs)**_ website.
 
 ### asl_gremlin_pkg configuration
