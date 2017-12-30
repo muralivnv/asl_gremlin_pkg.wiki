@@ -21,7 +21,7 @@ The above flags can thought of as `n` is for `new` and `a` is for `add/append`
      ```bash
      rosrun trajectory_generation waypointSet_client -nx "10,20,30" -ny "40,50,60"
      ```
-     (OR) by running the same command twice with individual flags  
+     (or) by running the same command twice with individual flags  
      ```bash
      rosrun trajectory_generation waypointSet_client -nx "10,20,30" 
      ```  
@@ -32,7 +32,7 @@ The above flags can thought of as `n` is for `new` and `a` is for `add/append`
      ```bash
      rosrun trajectory_generation waypointSet_client -ax "80, 90" -ay "20, 30"
      ```
-     (OR) by running the same command twice with individual flags  
+     (or) by running the same command twice with individual flags  
      ```bash
      rosrun trajectory_generation waypointSet_client -ax "80,90"
      ```  
